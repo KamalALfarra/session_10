@@ -1,7 +1,7 @@
 # session_10
-This is the workforce session 10 It is quite simple running the main.py File 
-will print out the answers to each and every single question of course 
-the same answers Are commented next to every single print statement
+This is the work for session 10 it is quite simple running the main.py File 
+will print out the answers to each and every single question of the session 
+the same answers are commented next to every single print statement
 
 One finding that I need to explain furthermore is the answers for question 3 
 as all the other answers are extremely straightforward except this one Seeing 

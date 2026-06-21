@@ -1,3 +1,6 @@
 /data/raw/
-/.idea
 /data/processed/
+/.idea/
+venv/
+__pycache__/
+*.pyc
